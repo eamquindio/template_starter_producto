@@ -1,0 +1,104 @@
+{
+  "tests": [
+    {
+      "name": "Compilación del proyecto",
+      "setup": "",
+      "run": "mvn compile",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 10
+    },
+    {
+      "name": "Test: Cálculo precio categoría Básica",
+      "setup": "",
+      "run": "mvn test -Dtest=ProductoTest#testCalcularPrecioTotalCategoriaBasica",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 10
+    },
+    {
+      "name": "Test: Cálculo precio categoría Silver",
+      "setup": "",
+      "run": "mvn test -Dtest=ProductoTest#testCalcularPrecioTotalCategoriaSilver",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 10
+    },
+    {
+      "name": "Test: Cálculo precio categoría Gold",
+      "setup": "",
+      "run": "mvn test -Dtest=ProductoTest#testCalcularPrecioTotalCategoriaGold",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 10
+    },
+    {
+      "name": "Test: Cálculo precio categoría Platinum",
+      "setup": "",
+      "run": "mvn test -Dtest=ProductoTest#testCalcularPrecioTotalCategoriaPlatinum",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 10
+    },
+    {
+      "name": "Test: Venta rechazada por falta de stock",
+      "setup": "",
+      "run": "mvn test -Dtest=ProductoTest#testVentaRechazadaPorFaltaDeStock",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 10
+    },
+    {
+      "name": "Test: Venta exitosa",
+      "setup": "",
+      "run": "mvn test -Dtest=ProductoTest#testVentaExitosa",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 10
+    },
+    {
+      "name": "Test: Recarga de stock",
+      "setup": "",
+      "run": "mvn test -Dtest=ProductoTest#testRecargarStock",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 10
+    },
+    {
+      "name": "Test: Descuentos por cantidad",
+      "setup": "",
+      "run": "mvn test -Dtest=ProductoTest#testDescuentoPorCantidad",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 10
+    },
+    {
+      "name": "Test: Todos los tests",
+      "setup": "",
+      "run": "mvn test",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 10
+    }
+  ]
+}
